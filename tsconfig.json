@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "customConditions": ["react-native"],
+    "moduleSuffixes": [".native", ""],
+    "strict": true,
+    "noEmit": true
+  },
+  "include": ["app.ts"],
+  "references": [
+    { "path": "./pkg" }
+  ]
+}

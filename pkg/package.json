@@ -1,0 +1,10 @@
+{
+  "name": "pkg",
+  "exports": {
+    ".": {
+      "react-native": "./index.native.ts",
+      "types": "./index.ts",
+      "default": "./index.ts"
+    }
+  }
+}
